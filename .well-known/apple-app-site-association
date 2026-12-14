@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Y9YNQSMN52.com.kazuyaishikawa.miraisugoroku"],
+        "components": [
+          { "/": "/mirai-sugoroku/*", "?": { "room": "?*" }, "comment": "ミライすごろくの招待URL（?room=…）だけアプリで開く" }
+        ]
+      }
+    ]
+  }
+}
